@@ -1,9 +1,9 @@
 const articles = [
   {
     id: "brillare-rosemary-oil-shots",
-    category: "Hair Growth Edit",
-    title: "Brillare Rosemary Oil Shots feel like a practical pick when hair fall is the main concern",
-    dek: "This eight-shot rosemary oil pack is built around scalp nourishment, thickness, and breakage control without the heavy feel people usually expect from hair oil.",
+    category: "Scalp Wellness",
+    title: "Brillare Rosemary Oil Shots are quietly becoming the go-to for anyone serious about slowing hair fall",
+    dek: "Eight pre-measured oil shots built around rosemary extract. No heavy residue, no guesswork — just a clean, focused treatment for people who want results without overhauling their routine.",
     author: "WI Thinkers Editorial Desk",
     readTime: "4 min read",
     updated: "Updated May 15, 2026",
@@ -11,60 +11,58 @@ const articles = [
     topPick: false,
     sections: [
       {
-        heading: "What this product is",
+        heading: "Breaking down what you actually get",
         paragraphs: [
           <>
-            If the first post is going to be about hair care, this is a much
-            better fit. Brillare 20% Rosemary Oil Shots are meant for people
-            dealing with hair fall, thinning, or a scalp that feels neglected.
-            It comes as a pack of 8 oil shots with a total quantity of 48 ml,
-            and the product is positioned for both men and women across all
-            hair types.
+            Brillare's 20% Rosemary Oil Shots come as a compact pack of 8 shots
+            totalling 48 ml — a format that's unusually practical for a hair oil.
+            Each shot is a pre-portioned dose, which takes the guesswork out of
+            application and stops the common problem of overloading the scalp
+            with product. The formula is designed for all hair types and works
+            equally well for men and women.
           </>,
           <>
-            What makes it easier to talk about in a real blog setting is that
-            it is not pretending to be complicated. It is a rosemary-based,
-            non-greasy hair oil that focuses on hair growth support, thickness,
-            and scalp nourishment. If you want to check the product source, you
-            can browse the{" "}
+            At its core, it's a rosemary-first formulation that stays lightweight
+            on the scalp. For those who've given up on traditional hair oils because
+            of the greasy aftermath, this one sits in a different category entirely.
+            You can find the full product listing on the{" "}
             <a
               className="blog-inline-link"
               href="https://amzn.to/43dBGAG"
               target="_blank"
               rel="noreferrer"
             >
-              Brillare Rosemary Oil Shots on Amazon
+              Brillare Rosemary Oil Shots Amazon page
             </a>
             .
           </>,
         ],
       },
       {
-        heading: "Why it stands out",
+        heading: "Where the real value sits",
         paragraphs: [
           <>
-            The strongest part of the product story is the scalp focus. The key
-            benefits called out here are better blood circulation to the scalp,
-            deeper nourishment, retained natural moisture, and stronger hair
-            follicles with less breakage. Those are the exact points most
-            people look for when they are trying to get ahead of shedding
-            before it gets worse.
+            The product does several things that matter in a hair fall routine —
+            improving scalp blood flow, strengthening follicles at the root, locking
+            in moisture, and reducing the kind of daily breakage that adds up over
+            weeks. These aren't vague marketing points; they're the specific
+            mechanisms rosemary has been studied for in the context of hair health.
           </>,
           <>
-            It also helps that the formula is marked alcohol free, which will
-            matter to shoppers who prefer cleaner-feeling scalp products. The
-            shot format is another reason this one feels usable. Instead of a
-            large bottle that ends up sitting on the shelf, this feels more
-            like a treatment-style product that can be worked into a regular
-            routine without much mess.
+            Being alcohol-free is a meaningful detail too. Alcohol in scalp products
+            can undo a lot of the nourishment work by drying the scalp out between
+            uses. The shot format reinforces consistency — instead of a 200 ml bottle
+            that gets used twice and forgotten, an 8-shot pack feels more like a
+            structured course of treatment, which is more likely to deliver visible
+            results.
           </>,
         ],
       },
     ],
     notes: [
-      "Supports scalp nourishment, circulation, and reduced breakage",
-      "Non-greasy, alcohol-free, and suitable for all hair types",
-      "8 rosemary oil shots in a 48 ml pack for a simpler routine",
+      "Pre-measured shots remove the mess and inconsistency of traditional oiling",
+      "Alcohol-free and non-greasy — suitable for those who dislike heavy oil textures",
+      "Targets blood circulation, follicle strength, and daily breakage reduction",
     ],
     shopLinks: [
       {
@@ -76,8 +74,8 @@ const articles = [
   {
     id: "brillare-rosemary-redensyl-scalp-serum",
     category: "Scalp Serum",
-    title: "Brillare Rosemary & Redensyl Scalp Serum feels like the smarter step if you want growth support without a heavy oil routine",
-    dek: "This 30 ml scalp serum leans on rosemary and redensyl, and the appeal is less about drama and more about a lightweight, fast-absorbing treatment people can actually keep using.",
+    title: "Brillare Rosemary & Redensyl Scalp Serum is worth paying attention to if thinning is what you're actually dealing with",
+    dek: "A 30 ml serum that pairs rosemary with redensyl — an ingredient increasingly backed by dermatologists — and keeps the texture light enough that people actually use it.",
     author: "WI Thinkers Editorial Desk",
     readTime: "4 min read",
     updated: "Updated May 15, 2026",
@@ -85,59 +83,57 @@ const articles = [
     topPick: true,
     sections: [
       {
-        heading: "Why a scalp serum can be easier to commit to",
+        heading: "What redensyl actually brings to the formula",
         paragraphs: [
           <>
-            When hair fall is the main concern, not everyone wants to go back
-            to a full oiling routine. A leave-in scalp serum usually feels
-            easier to keep up with because it is more targeted, lighter in
-            texture, and simpler to work into an ordinary day without making
-            the rest of the hair feel coated.
+            Redensyl has been getting quiet attention in professional hair care
+            circles as an alternative to minoxidil — it works by targeting stem
+            cells in hair follicles to reactivate the growth phase rather than
+            just increasing surface blood flow. Pairing it with rosemary, which
+            supports circulation and reduces inflammation at the scalp level,
+            makes this more than a standard leave-in treatment.
           </>,
           <>
-            That is where Brillare Rosemary &amp; Redensyl Scalp Serum starts to
-            make sense. It is a 30 ml scalp-focused treatment for adults, built
-            around a 97% natural formula and positioned for all hair types. If
-            you want the exact product page, you can open the{" "}
+            Brillare's 30 ml Rosemary &amp; Redensyl Scalp Serum puts both to work
+            in a 97% natural formula that covers adult users of all hair types.
+            It's small enough to be portable and concentrated enough that a little
+            goes a long way per session. You can view the current listing on the{" "}
             <a
               className="blog-inline-link"
               href="https://amzn.to/439Um4j"
               target="_blank"
               rel="noreferrer"
             >
-              Brillare Rosemary &amp; Redensyl Scalp Serum on Amazon
+              Brillare Rosemary &amp; Redensyl Scalp Serum Amazon page
             </a>
             .
           </>,
         ],
       },
       {
-        heading: "What makes this Brillare pick more believable",
+        heading: "Why the texture makes a difference in real use",
         paragraphs: [
           <>
-            The ingredient pairing is the part that reads best here. Rosemary
-            and redensyl together make this feel more like a scalp-first growth
-            support product than a generic shine serum, which is usually what
-            people want when thinning, shedding, or weaker roots start becoming
-            the bigger concern. It also helps that the product is already
-            sitting at 4.8 out of 5 from 69 ratings and shows up high in the
-            hair-regrowth treatment category.
+            One of the most consistent complaints about scalp serums is that they
+            feel sticky, heavy, or too present throughout the day. This one avoids
+            all three. Buyers across 69 verified ratings describe it as quick to
+            absorb, non-greasy, and noticeably soothing — which matters when you're
+            applying something directly to the scalp and then going about your day.
           </>,
           <>
-            The customer feedback makes the routine angle stronger too. People
-            keep describing it as lightweight, non-greasy, quick to absorb, and
-            soothing on the scalp, which matters a lot for a product that is
-            supposed to stay close to the roots. In blog terms, that makes it
-            easier to recommend because it sounds usable, not just promising on
-            paper.
+            That feedback pushes the rating to 4.8 out of 5, and the product ranks
+            well in the hair regrowth treatment category specifically — not just
+            general hair care. For a serum with a functional ingredient pairing and
+            usable texture, that's a credible signal that the formula holds up in
+            practice and not just on the packaging.
           </>,
         ],
       },
     ],
     notes: [
-      "97% natural formula with rosemary and redensyl for hair-growth support",
-      "Lightweight, non-greasy texture that absorbs quickly and feels soothing",
-      "4.8/5 from 69 ratings and ranked highly in Hair Regrowth Treatments",
+      "Redensyl targets follicle stem cells — a step beyond standard growth serums",
+      "97% natural, absorbs fast, and leaves no sticky or heavy finish on the scalp",
+      "Rated 4.8/5 across 69 verified reviews, ranked high in Hair Regrowth Treatments",
     ],
     shopLinks: [
       {
@@ -148,9 +144,9 @@ const articles = [
   },
   {
     id: "brillare-rosemary-shampoo",
-    category: "Hair Wash",
-    title: "Brillare Rosemary Shampoo feels like a stronger everyday wash when hair fall and breakage are the two things you want to manage first",
-    dek: "This 200 ml rosemary shampoo combines an 80% natural formula, 2% caffeine, aloe vera, and a gentle cleansing base, so it reads more like a daily support product than a harsh treatment wash.",
+    category: "Daily Wash",
+    title: "Brillare Rosemary Shampoo earns its place in a hair fall routine by doing the everyday work most treatment shampoos skip",
+    dek: "200 ml of a vegan, sulphate-free wash that uses rosemary oil, 2% caffeine, and aloe vera to clean without stripping — and actually holds up for regular use.",
     author: "WI Thinkers Editorial Desk",
     readTime: "4 min read",
     updated: "Updated May 15, 2026",
@@ -158,59 +154,58 @@ const articles = [
     topPick: false,
     sections: [
       {
-        heading: "Why this kind of shampoo is easy to work into a routine",
+        heading: "The case for starting with your shampoo",
         paragraphs: [
           <>
-            Not every hair-fall routine has to begin with an oil or serum. For
-            a lot of people, the easiest upgrade is simply using a shampoo that
-            feels more targeted than a basic cleanser, especially when breakage
-            and weaker-looking hair have started becoming the more visible
-            issue.
+            Most hair fall conversations jump straight to serums or oils, but the
+            shampoo is what touches the scalp most often. A cleanser that strips
+            moisture, disrupts the scalp's natural balance, or uses harsh sulfates
+            can quietly undo everything else in a routine — and for people washing
+            their hair three or four times a week, that adds up.
           </>,
           <>
-            Brillare Rosemary Shampoo fits that slot well. It is a 200 ml,
-            vegan, adult-use formula for all hair types, and the product is
-            framed around anti-hair-loss support rather than just surface
-            softness. If you want the direct source page, you can open the{" "}
+            Brillare Rosemary Shampoo approaches this from a different angle. It's
+            a 200 ml, vegan formula built for adults across all hair types, and it
+            treats the wash step as an active part of a hair fall routine rather than
+            just prep. The full product page is available on the{" "}
             <a
               className="blog-inline-link"
               href="https://amzn.to/4ds7FSx"
               target="_blank"
               rel="noreferrer"
             >
-              Brillare Rosemary Shampoo on Amazon
+              Brillare Rosemary Shampoo Amazon listing
             </a>
             .
           </>,
         ],
       },
       {
-        heading: "What makes this one more believable as an everyday pick",
+        heading: "How the formula works in practice",
         paragraphs: [
           <>
-            The ingredient story is what makes this read well. Rosemary oil and
-            2% caffeine are positioned for strength, breakage control, scalp
-            circulation, and healthier-looking growth support, while aloe vera
-            helps keep the wash from feeling too stripping. That balance matters
-            because shampoos meant for hair fall can sometimes feel harsher than
-            people want to use regularly.
+            The ingredient combination is considered. Rosemary oil provides the
+            growth and circulation support; 2% caffeine — a concentration closer
+            to what you'd find in a targeted scalp treatment than a typical shampoo
+            — adds stimulation to the follicle level; and aloe vera keeps the wash
+            gentle enough for frequent use. It's sulphate-free and paraben-free,
+            which matters especially for people who are already dealing with a
+            sensitised or reactive scalp.
           </>,
           <>
-            The customer side makes it easier to trust too. Shoppers keep
-            talking about reduced hair fall, better strength, a gentle scalp
-            feel, solid cleansing without moisture loss, and a finish that
-            leaves hair softer, shinier, and more manageable. Add the 4.8 out
-            of 5 rating from 110 reviews and its stronger placement in the
-            shampoo category, and it starts to feel like a sensible routine
-            product instead of a random shelf add-on.
+            The buyer feedback reflects this balance well. Across 110 reviews sitting
+            at 4.8 out of 5, the most repeated points are reduced shedding after
+            regular use, improved manageability, a clean scalp feel that doesn't
+            leave hair dry, and noticeably softer texture post-wash. For something
+            used this frequently, that's the right mix of things to get right.
           </>,
         ],
       },
     ],
     notes: [
-      "80% natural formula with rosemary oil, 2% caffeine, and aloe vera",
-      "Vegan, sulphate-free, paraben-free, and suitable for all hair types",
-      "4.8/5 from 110 reviews with strong feedback on gentleness and strength",
+      "2% caffeine is a higher concentration than most shampoos include — closer to a treatment level",
+      "Sulphate-free and paraben-free, making it safe for sensitive or reactive scalps",
+      "4.8/5 from 110 reviews with consistent feedback on gentleness and reduced shedding",
     ],
     shopLinks: [
       {
@@ -305,20 +300,20 @@ export default function BlogPage() {
     <div className="page-stack">
       <section className="page-card page-panel blog-hero">
         <p className="eyebrow">Blog</p>
-        <h1 className="page-title">Top Beauty Care Picks</h1>
-        <p className="page-copy">Curated products we love</p>
+        <h1 className="page-title">Hair Care That Actually Works</h1>
+        <p className="page-copy">Honest picks for real routines</p>
         <div className="blog-hero-note">
-          Editorial notes, routine-based recommendations, and affiliate links
-          placed where they naturally belong.
+          Ingredient-led reviews, routine context, and affiliate links disclosed
+          clearly so you always know what you're clicking.
         </div>
       </section>
 
       <section className="page-card page-panel blog-intro-card">
         <p className="blog-intro-text">
-          This page is meant to read more like a real beauty blog than a
-          product wall. Instead of throwing products at the screen, we are
-          using article-style recommendations that explain why a pick feels
-          interesting, who it suits, and where you can naturally browse it.
+          Every product here gets the same treatment: we look at what's in it,
+          who it's actually for, and whether the customer feedback matches what
+          the label promises. The goal is to make the recommendation useful, not
+          just convincing.
         </p>
       </section>
 
@@ -330,9 +325,9 @@ export default function BlogPage() {
 
       <section className="page-card page-panel blog-disclaimer-card">
         <p className="blog-disclaimer">
-          This page contains affiliate links. We may earn a small commission at
-          no extra cost to you. Retailer labels such as Amazon Affiliate Link
-          and Myntra Affiliate Link are shown to keep the source clear.
+          This page includes affiliate links. We may receive a small commission
+          on purchases made through these links, at no additional cost to you.
+          Source labels are shown on every link so you always know where it leads.
         </p>
       </section>
     </div>
